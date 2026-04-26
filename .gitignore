@@ -15,10 +15,16 @@
 
 # next.js
 /.next/
+**/.next/
 /out/
 
 # production
 /build
+**/dist/
+
+# turborepo
+.turbo
+**/.turbo/
 
 # misc
 .DS_Store
@@ -45,6 +51,7 @@ package-lock.json
 npm-shrinkwrap.json
 yarn.lock
 pnpm-lock.yaml
+bun.lock
 
 # TEMPS
 temp
